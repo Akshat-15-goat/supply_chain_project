@@ -1,0 +1,5 @@
+data/dataco.csv
+data/dataco_clean.csv
+data/supply_chain.db
+*.pyc
+__pycache__/

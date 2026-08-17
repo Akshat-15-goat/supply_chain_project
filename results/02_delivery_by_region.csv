@@ -1,0 +1,24 @@
+order_region,total_orders,late_delivery_pct,avg_lead_time_gap
+Central Africa,1677,57.96,0.64
+South Asia,7731,56.27,0.6
+East Africa,1852,55.94,0.57
+Western Europe,27109,55.85,0.6
+South of  USA ,4045,55.77,0.58
+East of USA,6915,55.66,0.58
+Eastern Europe,3920,55.66,0.58
+Southeast Asia,9539,55.53,0.56
+Central Asia,553,55.33,0.65
+West Asia,6009,55.28,0.57
+US Center ,5887,55.24,0.59
+Central America,28341,54.75,0.56
+North Africa,3232,54.52,0.55
+Southern Europe,9431,54.38,0.52
+Eastern Asia,7280,54.33,0.57
+South America,14935,54.31,0.56
+Northern Europe,9792,54.04,0.55
+Oceania,10148,54.02,0.56
+West of USA ,7993,53.96,0.56
+Southern Africa,1157,53.33,0.48
+Caribbean,8318,53.08,0.55
+West Africa,3696,52.84,0.55
+Canada,959,48.8,0.39

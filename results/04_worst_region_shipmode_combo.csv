@@ -1,0 +1,11 @@
+order_region,shipping_mode,total_orders,late_delivery_pct
+Southern Europe,First Class,1504,97.21
+South Asia,First Class,1283,96.65
+US Center ,First Class,986,96.45
+East of USA,First Class,1089,96.42
+Eastern Europe,First Class,658,96.05
+Northern Europe,First Class,1418,95.98
+Central America,First Class,4382,95.5
+Southeast Asia,First Class,1552,95.49
+West Asia,First Class,994,95.27
+Western Europe,First Class,4312,95.25
